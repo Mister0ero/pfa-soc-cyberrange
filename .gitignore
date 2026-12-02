@@ -1,0 +1,32 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Logs and potentially sensitive evidence
+*.log
+logs/
+evidence/raw/
+evidence/unredacted/
+
+# Local lab artefacts
+*.ova
+*.vmdk
+*.vdi
+*.iso
+*.qcow2
+*.pcap
+*.pcapng
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
